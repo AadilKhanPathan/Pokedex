@@ -1,6 +1,5 @@
 { 
-  "homepage": "https://AadilKhanPathan.github.io/Pokedex",
-  "name": "pokedex",
+   "name": "pokedex",
   "private": true,
   "version": "0.0.0",
   "type": "module",
