@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: url("./assets/5322507.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container{
+    margin: 0 auto;
+    background: #EE3734;
+    padding: 40px 30px 50px;
+    border-radius: 8px;
+    min-width: 410px;
+    border: 4px solid black;
+    backdrop-filter: blur(30px);
+    /* box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.5); */
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+
+.random{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.random img{
+    max-height: 50px;
+    cursor: pointer;
+}
+
+.random img:hover{
+    transform: scale(1.05);
+}
+
+.random span{
+    width: 120px;
+}
+
+.searchBar{
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 5px 5px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #353A48;
+    border-radius: 40px;   
+}
+
+input{
+    color: aliceblue;
+    font-size: 1.2rem;
+    height: 50px;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+}
+/* The White Circle Wrapper */
+.icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+
+    color: rgb(32, 95, 255);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+  
+  width: 55px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: none; /* Removes default button border */
+  cursor: pointer;
+  margin-top: 4px;
+  margin-right: 4px; /* Keeps it neatly spaced from the right edge */
+  transition: transform 0.2s ease;
+}
+
+/* The actual React Icon inside it */
+.search-icon {
+  font-size: 20px;   /* This is the easiest way to size React Icons! */
+  color: #EE3734;     /* This controls the color of the magnifying glass */
+}
+
+/* Hover effect on the whole button */
+.icon-button:hover {
+  transform: scale(1.05);
+}
+.type{
+    text-transform: capitalize;
+}
+h2::first-letter{
+    text-transform: uppercase;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px 0px;
+}
+
+img{
+    height: 200px;
+    background-color: aliceblue;
+    border: 3px solid #353A48;
+    border-radius: 9px;
+}
+
+.types_measurments{
+    display: flex;
+    margin: 10px 0;
+}
+.types{
+    width: 50%;
+}
+.measurements{
+    padding-right: 50px;
+}
+
+.abilities{
+    margin: 10px 0;
+}
+
+.stats_abilities{
+    display: flex;
+   
+    margin: 10px 0;
+}
+
+.stats{
+    width: 50%;
+}
