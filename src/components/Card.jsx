@@ -1,13 +1,23 @@
-import React from "react";
+import React, { useState } from "react";
+import './Home'
 
 function Card({ pokemon }) {
+  const [isShiny, setIsShiny] = useState(false);
+
+  const frontSprite = isShiny ? pokemon.sprites.front_shiny : pokemon.sprites.front_default;
+  const backSprite = isShiny ? pokemon.sprites.back_shiny : pokemon.sprites.back_default;
+  
   return (
     <div className="card">
-      <h2>{pokemon.name}</h2>
+      <div className="card-header">
+        <h2>{pokemon.name}</h2>
+        <button className="toggle" onClick={() => setIsShiny(!isShiny)}>{isShiny ? "showing shiny" : "show shiny version"}</button>
+      </div>
+      
 
       <div className="images">
-        <img src={pokemon.sprites.front_default} alt={pokemon.name} />
-        <img src={pokemon.sprites.back_default} alt={pokemon.name} />
+        <img src={frontSprite} alt={pokemon.name} />
+        <img src={backSprite} alt={pokemon.name} />
       </div>
 
       <div className="types_measurments">
@@ -16,7 +26,7 @@ function Card({ pokemon }) {
 
           {pokemon.types.map((type) => (
             <span className="type" key={type.slot}>
-              [ {type.type.name} ]{" "}
+               <img className="icons" src={`/public/${type.type.name}.png`} alt="" />{" "}{type.type.name} 
             </span>
           ))}
         </div>
