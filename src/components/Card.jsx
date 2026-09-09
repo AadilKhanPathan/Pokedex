@@ -35,7 +35,7 @@ function Card({ pokemon }) {
                 className="icons"
                 src={`/public/${type.type.name}.png`}
                 alt=""
-              />{type.type.name}
+              />
             </span>
           ))}
         </div>

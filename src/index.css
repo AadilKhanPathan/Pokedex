@@ -4,6 +4,7 @@
   margin: 0;
   padding: 0;
   font-family: "Poppins", sans-serif;
+  
 }
 
 body {
@@ -16,6 +17,7 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+  color: aliceblue;
 }
 
 .container {
@@ -79,7 +81,7 @@ input {
   align-items: center;
   justify-content: center;
 
-  color: rgb(32, 95, 255);
+  
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 
   width: 55px;
@@ -96,7 +98,8 @@ input {
 /* The actual React Icon inside it */
 .search-icon {
   font-size: 20px; /* This is the easiest way to size React Icons! */
-  color: #ee3734; /* This controls the color of the magnifying glass */
+  color: #353a48;
+   /* This controls the color of the magnifying glass */
 }
 
 /* Hover effect on the whole button */
@@ -122,11 +125,11 @@ h2::first-letter {
 
 
 .icons{
-  height: 22px;
-  border: none;
-  border-radius: 4px;
-  padding: 3px;
-  /* background: transparent; */
+  height: 25px;
+  /* border: none; */
+  border-radius: 3px;
+  /* padding: 3px; */
+  background: rgb(57, 57, 57);
 }
 
 .images {
@@ -166,8 +169,9 @@ img {
 .types {
   width: 50%;
 }
-.measurements {
+.measurement {
   padding-right: 50px;
+  margin-top: 20px;
 }
 
 .abilities {
